@@ -1,2 +1,2 @@
-# Libal-trinity-academy-website
-Libal Trinity Academy Website
+# libal-trinity-academy-website
+libal Trinity Academy Website
